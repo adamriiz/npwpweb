@@ -1,0 +1,370 @@
+<!doctype html>
+
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jasa Pembuatan NPWP | Adamriiz</title>
+  <meta name="description" content="Jasa pembuatan NPWP pribadi & usaha — cepat, aman, dan tanpa ribet. Konsultasi pajak dasar disertakan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0b0c;
+      --surface:#0f1113;
+      --muted:#bfc7ce;
+      --accent:#00aaff;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      --container:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      background:linear-gradient(180deg,var(--bg),#050506 120%);
+      color:#e9eef2;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.6;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--container);margin:0 auto;padding:0 20px}/* Header */
+header{position:fixed;inset:0 0 auto 0;display:flex;align-items:center;justify-content:space-between;padding:22px 40px;background:transparent;z-index:999}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#006f9a);display:flex;align-items:center;justify-content:center;font-weight:700}
+.logo span{font-size:18px;color:#021;transform:translateY(1px)}
+nav{display:flex;gap:18px;align-items:center}
+nav a{color:#dce8ee;font-weight:600;padding:8px 12px;border-radius:10px;transition:background .18s,transform .12s}
+nav a:hover{background:var(--glass);transform:translateY(-2px)}
+.cta-header{background:var(--accent);color:#04111a;padding:10px 16px;border-radius:12px;font-weight:700}
+
+/* Hero */
+.hero{min-height:95vh;display:flex;align-items:center}
+.hero-inner{display:grid;grid-template-columns:1fr 420px;gap:50px;align-items:center;width:100%}
+.hero-copy h1{font-size:44px;line-height:1.02;margin:0 0 18px;color:#ffffff}
+.hero-copy p{color:var(--muted);font-size:18px;margin:0 0 26px}
+.hero-actions{display:flex;gap:14px;align-items:center}
+.btn{background:#ffffff;color:#071018;padding:12px 20px;border-radius:999px;font-weight:700;display:inline-block}
+.btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.08);color:var(--muted)}
+
+/* Card mock */
+.card-frame{background:linear-gradient(180deg,#080808, #0f1416);border-radius:16px;padding:22px;box-shadow:0 12px 40px rgba(0,0,0,0.6);height:100%}
+.card-title{font-weight:700;margin-bottom:8px;color:var(--accent)}
+.card-sub{color:var(--muted);font-size:14px}
+
+/* Services */
+section{padding:80px 0}
+.section-head{max-width:900px;margin:0 auto 24px;text-align:center}
+.section-head h2{font-size:28px;margin:0;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.service-card{background:linear-gradient(180deg,#0c0d0e, #121416);padding:26px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.service-card h3{margin:0 0 10px;color:var(--accent)}
+.service-card p{margin:0;color:var(--muted)}
+
+/* Why choose */
+.why{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+.why .txt{flex:1}
+.why .list{flex:1}
+.list-item{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.dot{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,0.03);display:flex;align-items:center;justify-content:center}
+
+/* Testimonials */
+.testi{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.testimonial{background:linear-gradient(180deg,#0f1112,#0b0d0e);padding:18px;border-radius:12px}
+.testi p{color:var(--muted)}
+
+/* FAQ */
+.faq{max-width:900px;margin:0 auto;text-align:left}
+.q{background:rgba(255,255,255,0.02);padding:14px;border-radius:10px;margin-bottom:10px;cursor:pointer}
+.q h4{margin:0}
+.q p{margin:10px 0 0;color:var(--muted);display:none}
+
+/* Contact */
+.contact-wrap{display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap}
+.contact-left{flex:1}
+.contact-right{width:380px;background:linear-gradient(180deg,#0b0d0e,#070809);padding:22px;border-radius:12px}
+.field{display:flex;flex-direction:column;margin-bottom:12px}
+.field input,.field textarea{padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff}
+.small{font-size:13px;color:var(--muted)}
+
+footer{padding:40px 0;border-top:1px solid rgba(255,255,255,0.03);text-align:center;color:var(--muted)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr 360px;padding-top:56px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .testi{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  header{padding:16px}
+  .hero-inner{grid-template-columns:1fr;padding:36px 12px}
+  .hero-copy h1{font-size:28px}
+  .grid{grid-template-columns:1fr}
+  .card-frame{padding:16px}
+  .contact-right{width:100%}
+}
+
+/* small animation */
+.fade-up{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.in-view{opacity:1;transform:none}
+
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <div class="logo"><span>AR</span></div>
+      <div style="display:flex;flex-direction:column;line-height:1">
+        <div style="font-weight:700">Adamriiz</div>
+        <div style="font-size:12px;color:var(--muted)">Jasa Pembuatan NPWP</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#layanan">Layanan</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#kontak">Kontak</a>
+      <a class="cta-header" href="https://wa.me/6288290768149" target="_blank">Pesan Sekarang</a>
+    </nav>
+  </header>  <main class="container">
+    <section class="hero" style="padding-top:90px">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 class="fade-up">Buat NPWP dengan cepat, aman, dan resmi — tanpa ribet.</h1>
+          <p class="fade-up">Kami menangani seluruh proses pembuatan NPWP pribadi & badan usaha. Hanya perlu kirim dokumen, sisanya biarkan kami yang urus langsung ke DJP. Aman, cepat, transparan.</p>
+          <div class="hero-actions">
+            <a class="btn fade-up" href="#kontak">Mulai Sekarang</a>
+            <a class="btn secondary fade-up" href="#layanan">Lihat Layanan</a>
+          </div>
+        </div><div class="card-frame fade-up" aria-hidden="true">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+        <div>
+          <div class="card-title">NPWP Service</div>
+          <div class="card-sub">Proses cepat • Legal • Terpercaya</div>
+        </div>
+        <div style="font-size:12px;color:var(--muted)">Trusted</div>
+      </div>
+
+      <div style="margin-top:20px">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div style="width:58px;height:58px;border-radius:10px;background:linear-gradient(180deg,#071018,#0b2530);"></div>
+          <div>
+            <div style="font-weight:700">Proses online</div>
+            <div style="color:var(--muted);font-size:13px">Kirim dokumen lewat chat / form — kami urus sisanya</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <div style="background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;font-size:13px">NPWP Pribadi</div>
+          <div style="background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;font-size:13px">NPWP Usaha</div>
+          <div style="background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;font-size:13px">Konsultasi Pajak</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="layanan">
+  <div class="section-head">
+    <h2>Layanan Kami</h2>
+    <p style="color:var(--muted);margin-top:10px;max-width:760px;margin-left:auto;margin-right:auto">Pilih layanan yang sesuai — semua diproses oleh tim berpengalaman dan kami bantu sampai NPWP aktif.</p>
+  </div>
+
+  <div class="grid">
+    <div class="service-card fade-up">
+      <h3>NPWP Pribadi</h3>
+      <p>Untuk karyawan, profesional, dan wiraswasta yang butuh NPWP untuk kepentingan pekerjaan atau administrasi. Kami bantu pengisian formulir dan submit ke DJP.</p>
+    </div>
+    <div class="service-card fade-up">
+      <h3>NPWP Usaha</h3>
+      <p>Pembuatan NPWP untuk CV, PT, atau usaha mikro. Termasuk panduan dokumen yang diperlukan dan aktivasi untuk keperluan faktur/izin usaha.</p>
+    </div>
+    <div class="service-card fade-up">
+      <h3>Konsultasi Pajak Dasar</h3>
+      <p>Sesi singkat untuk memahami kewajiban pajak, pembukuan sederhana, dan tips agar laporan pajak tidak salah langkah.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="why" style="padding-top:40px">
+  <div class="section-head">
+    <h2 id="why">Kenapa Pilih Kami</h2>
+    <p style="color:var(--muted);max-width:760px;margin:12px auto 0">Proses cepat, aman, dan transparan. Kami bantu langkah demi langkah hingga NPWP aktif.</p>
+  </div>
+
+  <div class="why container" style="max-width:var(--container);margin-top:20px">
+    <div class="txt">
+      <div style="font-weight:700;font-size:20px;color:#fff;margin-bottom:12px">Layanan yang fokus pada hasil</div>
+      <p style="color:var(--muted);max-width:560px">Kami paham bahwa dokumen pajak bisa bikin pusing. Tim kami menyederhanakan proses: kamu tinggal siapkan data, kami urus pengisian, verifikasi, dan submit. Komunikasi via WhatsApp / email sampai tuntas.</p>
+    </div>
+    <div class="list">
+      <div class="list-item">
+        <div class="dot">✓</div>
+        <div>
+          <div style="font-weight:700">Proses Online Penuh</div>
+          <div style="color:var(--muted);font-size:14px">Tanpa harus datang ke kantor pajak. Hemat waktu & tenaga.</div>
+        </div>
+      </div>
+
+      <div class="list-item">
+        <div class="dot">🔒</div>
+        <div>
+          <div style="font-weight:700">Data Aman & Rahasia</div>
+          <div style="color:var(--muted);font-size:14px">Kami jaga kerahasiaan dokumen sesuai standar keamanan.</div>
+        </div>
+      </div>
+
+      <div class="list-item">
+        <div class="dot">⏱️</div>
+        <div>
+          <div style="font-weight:700">Proses Cepat</div>
+          <div style="color:var(--muted);font-size:14px">Biasanya selesai dalam 1–2 jam kerja tergantung verifikasi DJP.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="testimoni">
+  <div class="section-head">
+    <h2>Testimoni</h2>
+    <p style="color:var(--muted);">Ulasan nyata dari pelanggan kami.</p>
+  </div>
+  <div class="testi">
+    <div class="testimonial fade-up">
+      <p>"Proses cepat dan adminnya sangat membantu — hanya kirim foto berkas, sisanya diurus. NPWP aktif dalam 1 jam."</p>
+      <div style="margin-top:12px;font-weight:700">— Siti, Jakarta</div>
+    </div>
+    <div class="testimonial fade-up">
+      <p>"Awalnya ragu, tapi ternyata aman dan terpercaya. Penjelasannya jelas dan respons cepat via WhatsApp."</p>
+      <div style="margin-top:12px;font-weight:700">— Rian, Bandung</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>FAQ</h2>
+    <p style="color:var(--muted);">Pertanyaan yang sering diajukan.</p>
+  </div>
+  <div class="faq">
+    <div class="q" data-open>
+      <h4>Apa saja dokumen yang dibutuhkan?</h4>
+      <p>Foto KTP, Foto KK. Untuk NPWP usaha: akta usaha / bukti usaha sederhana (jika ada).</p>
+    </div>
+    <div class="q">
+      <h4>Berapa lama prosesnya?</h4>
+      <p>Umumnya 1–2 jam kerja, tergantung proses verifikasi di DJP.</p>
+    </div>
+    <div class="q">
+      <h4>Apakah aman menyerahkan dokumen?</h4>
+      <p>Kami menjaga kerahasiaan data dan hanya menggunakan data untuk keperluan pembuatan NPWP. Dokumen akan dihapus jika diminta setelah proses selesai.</p>
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="section-head">
+    <h2>Hubungi & Pesan</h2>
+    <p style="color:var(--muted);max-width:760px;margin:8px auto 0">Siap urus NPWP kamu hari ini. Pilih cara yang paling mudah untukmu.</p>
+  </div>
+
+  <div class="contact-wrap" style="max-width:var(--container);margin:24px auto;">
+    <div class="contact-left">
+      <p style="color:var(--muted)">Atau langsung chat via WhatsApp untuk proses paling cepat:</p>
+      <p style="margin-top:10px"><a class="btn" href="https://wa.me/6288290768149" target="_blank">Chat ke WhatsApp</a></p>
+
+      <div style="margin-top:26px">
+        <h3 style="margin:0 0 8px;color:#fff">Form Pesanan</h3>
+        <p class="small">Isi data singkat, kami akan menghubungi via WhatsApp untuk langkah selanjutnya.</p>
+        <div style="margin-top:12px">
+          <div class="field"><label class="small">Nama lengkap</label><input type="text" id="name" placeholder="Nama lengkap"></div>
+          <div class="field"><label class="small">Nomor WhatsApp</label><input type="text" id="phone" placeholder="ex: 62812xxxx"></div>
+          <div class="field"><label class="small">Jenis layanan</label>
+            <select id="service" style="padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:#fff">
+              <option value="npwp_personal">NPWP Pribadi</option>
+              <option value="npwp_business">NPWP Usaha</option>
+              <option value="consult">Konsultasi Pajak</option>
+            </select>
+          </div>
+          <div class="field"><label class="small">Pesan singkat (opsional)</label><textarea id="message" rows="4" placeholder="Contoh: saya ingin urus NPWP pribadi, KTP ada..."></textarea></div>
+          <div style="margin-top:8px"><button class="btn" id="submitBtn">Kirim Pesanan</button></div>
+          <div id="formStatus" style="margin-top:10px;color:var(--muted)"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-right">
+      <div style="font-weight:700">Kontak Cepat</div>
+      <div style="color:var(--muted);margin-top:8px">WhatsApp: <a href="https://wa.me/6288290768149" target="_blank">+62 882-9076-8149</a></div>
+      <div style="color:var(--muted);margin-top:8px">Email: <a href="mailto:adam@example.com">adamriiz77@gmail.com</a></div>
+
+      <div style="margin-top:18px">
+        <div style="font-weight:700;margin-bottom:8px">Jam Operasional</div>
+        <div class="small">Senin - Jumat: 08.00 - 22.00</div>
+        <div class="small">Sabtu - Minggu: 09.00 - 23.00</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+  </main>  <footer>
+    <div class="container">
+      <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-direction:column">
+        <div style="font-weight:700">Adamriiz — Jasa Pembuatan NPWP</div>
+        <div style="color:var(--muted)">© 2025 • Semua hak dilindungi</div>
+      </div>
+    </div>
+  </footer>  <script>
+    // Simple in-view animation
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting) e.target.classList.add('in-view');
+      });
+    },{threshold:0.12});
+    document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+
+    // FAQ toggle
+    document.querySelectorAll('.q').forEach(q=>{
+      q.addEventListener('click',()=>{
+        const p = q.querySelector('p');
+        const isOpen = p.style.display === 'block';
+        document.querySelectorAll('.q p').forEach(x=>x.style.display='none');
+        if(!isOpen) p.style.display='block';
+      });
+    });
+
+    // Simple form handler - opens WhatsApp with prefilled message
+    document.getElementById('submitBtn').addEventListener('click',()=>{
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+      const status = document.getElementById('formStatus');
+      if(!name || !phone){ status.textContent = 'Tolong isi nama dan nomor WhatsApp.'; return }
+      const serviceText = service === 'npwp_personal' ? 'NPWP Pribadi' : service === 'npwp_business' ? 'NPWP Usaha' : 'Konsultasi Pajak';
+      const text = `Halo, saya ${name} (${phone}) ingin layanan: ${serviceText}. ${message}`;
+      const wa = 'https://wa.me/6288290768149?text=' + encodeURIComponent(text);
+      status.textContent = 'Membuka WhatsApp...';
+      window.open(wa,'_blank');
+    });
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        const id = this.getAttribute('href');
+        if(id === '#') return;
+        const el = document.querySelector(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+
+  </script></body>
+</html>
